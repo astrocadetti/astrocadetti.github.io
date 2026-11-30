@@ -12,7 +12,8 @@ h1{margin:.2em 0 .3em;font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.15}
 .box{background:#ffffff10;border:1px solid #ffffff22;border-radius:16px;padding:14px 16px;margin:14px 0}
 .box h2{font-size:1rem;margin:0 0 .3em;color:var(--gold);letter-spacing:.04em;text-transform:uppercase}
 .box p{margin:.3em 0;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+@media (min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}}
 .card{display:block;text-decoration:none;color:inherit;background:var(--navy2);border:1px solid #ffffff1f;border-radius:18px;padding:10px 10px 14px;
 transition:transform .15s,border-color .15s}
 .card:hover,.card:focus-visible{transform:translateY(-2px);border-color:var(--gold);outline:none}
