@@ -1,0 +1,3 @@
+model-viewer (Google) – licenza Apache 2.0 – https://github.com/google/model-viewer
+Decoder Draco (Google) – licenza Apache 2.0 – https://github.com/google/draco
+Modelli 3D: NASA 3D Resources – https://github.com/nasa/NASA-3D-Resources
